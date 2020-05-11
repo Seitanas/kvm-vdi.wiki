@@ -1,6 +1,8 @@
 # KVM-VDI  
 This project aims to provide fully functional VDI solution by using open source virtualization.  
 Project supports two types of virtualization backend: plain QEMU-KVM and OpenStack (still in development).  
+
+kvm-vdi is dead. Maybe take a look at another project: https://github.com/Taisun-Docker/taisun
   
 ![Alt text](http://webjail.ring.lt/vdi/kvm-vdi.png?raw=true&1)
 ![Alt text](http://webjail.ring.lt/vdi/vdi.jpg?raw=true&4)
